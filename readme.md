@@ -27,7 +27,8 @@ and not guaranteed to be precise.
 ## Available Languages
 
 - 🇩🇪 **German (Original)**  
-  → https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-german
+  → https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-german  
+  *(Kostenloses Buch als PDF: [Download](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-german/blob/main/project-cosmic-symbiosis(free-book).pdf))*
 
 - 🇬🇧 **English (Auto-translated, in progress)**  
   → https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-english
