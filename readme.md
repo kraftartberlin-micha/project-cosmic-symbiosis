@@ -32,7 +32,7 @@ and not guaranteed to be precise.
 
 - 🇬🇧 **English (Auto-translated, in progress)**  
   → https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-english  
-  *(Free book as PDF: [Download](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-english/project-cosmic-symbiosis(free-book)-en.pdf))*
+  *(Free book as PDF: [Download](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-english/blob/main/project-cosmic-symbiosis(free-book)-en.pdf))*
 
 ---
 
