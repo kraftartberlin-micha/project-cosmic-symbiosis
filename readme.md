@@ -17,22 +17,22 @@ The **three-part novel** imagines how such a world might come to be. It follows 
 #### 1. Foundations Book
 *Principles, vision, and reflection.*
 
-*   **German:** [💻 Repository](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-corrective-german) · [📄 Free PDF](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-corrective-german/blob/main/project-cosmic-symbiosis%28free-book%29.pdf)
 *   **English:** [💻 Repository](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-corrective-english) · [📄 Free PDF](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-corrective-english/blob/main/project-cosmic-symbiosis%28free-book%29-en.pdf)
+*   **German:** [💻 Repository](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-corrective-german) · [📄 Free PDF](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-corrective-german/blob/main/project-cosmic-symbiosis%28free-book%29.pdf)
 
 #### 2. Three-part Novel
 *A journey through the transition to a new world.*
 
-*   **German:** [💻 Repository](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german)
-    *   [📄 Complete edition (Free PDF)](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.pdf)
-    *   [📄 Volume I – Der Übergang](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Band_I_Der_Uebergang.pdf)
-    *   [📄 Volume II – Die wachsende Welt](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Band_II_Die_wachsende_Welt.pdf)
-    *   [📄 Volume III – Der offene Horizont](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Band_III_Der_offene_Horizont.pdf)
 *   **English:** [💻 Repository](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english)
     *   [📄 Complete trilogy (Free PDF)](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/blob/main/Cosmic_Symbiosis_Complete_Trilogy.pdf)
     *   [📄 Volume I – The Transition](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/blob/main/Cosmic_Symbiosis_Volume_I_The_Transition.pdf)
     *   [📄 Volume II – The Growing World](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/blob/main/Cosmic_Symbiosis_Volume_II_The_Growing_World.pdf)
     *   [📄 Volume III – The Open Horizon](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-english/blob/main/Cosmic_Symbiosis_Volume_III_The_Open_Horizon.pdf)
+*   **German:** [💻 Repository](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german)
+    *   [📄 Complete edition (Free PDF)](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Romantrilogie_Gesamtausgabe.pdf)
+    *   [📄 Volume I – Der Übergang](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Band_I_Der_Uebergang.pdf)
+    *   [📄 Volume II – Die wachsende Welt](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Band_II_Die_wachsende_Welt.pdf)
+    *   [📄 Volume III – Der offene Horizont](https://github.com/kraftartberlin-micha/project-cosmic-symbiosis-a-three-part-novel-german/blob/main/Cosmic_Symbiosis_Band_III_Der_offene_Horizont.pdf)
 
 *All books were originally written in German.*
 
